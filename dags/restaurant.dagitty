@@ -1,0 +1,19 @@
+dag {
+  loyalty_member
+  lives_nearby
+  visit_days_3plus
+  tried_many_dishes
+  group_booking_month_1
+  regular_in_month_3 [outcome]
+
+  loyalty_member -> visit_days_3plus
+  lives_nearby -> visit_days_3plus
+  visit_days_3plus -> tried_many_dishes
+  lives_nearby -> tried_many_dishes
+  visit_days_3plus -> group_booking_month_1
+  lives_nearby -> group_booking_month_1
+  loyalty_member -> regular_in_month_3
+  lives_nearby -> regular_in_month_3
+  visit_days_3plus -> regular_in_month_3
+  tried_many_dishes -> regular_in_month_3
+}
