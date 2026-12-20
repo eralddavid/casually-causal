@@ -16,4 +16,5 @@ dag {
   lives_nearby -> regular_in_month_3
   visit_days_3plus -> regular_in_month_3
   tried_many_dishes -> regular_in_month_3
+  group_booking_month_1 -> regular_in_month_3
 }
