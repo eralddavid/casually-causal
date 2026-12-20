@@ -1,8 +1,10 @@
-# Casually Teaching Stakeholders Causality with LLMs
+# Casually Causal: Using LLMs to Build Consensus, Not Analysis
 
 Companion repository for a PyCon DE & PyData 2027 talk proposal.
 
-Business people know a lot about cause and effect, but they cannot write a causal graph. An LLM coding agent can translate: a sentence like *"loyalty members come back more often"* becomes an arrow in a Pearl-style DAG. From then on **the graph, not the LLM, decides what to control for**, and **the data checks whether the graph is right**.
+Analysis is rarely the bottleneck in a data team. Agreement is: getting a product manager, a marketer and a finance lead to agree on how the business works, and to trust the answer when it disagrees with them. Data is a socio-technical system.
+
+This repository shows one way to point an LLM at that bottleneck. Each stakeholder states their beliefs in plain language (*"loyalty members come back more often"*), and an LLM agent turns every sentence into an arrow in one shared Pearl-style causal graph (DAG), asks clarifying questions, and shows where people disagree. Then **the graph, not the LLM, decides what to control for**, and **the data checks whether the graph is right**.
 
 Everything here runs on a made-up neighbourhood restaurant with synthetic diners, so every true effect is known.
 
